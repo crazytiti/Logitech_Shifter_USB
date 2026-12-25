@@ -1,4 +1,5 @@
 # Logitech Shifter / Pedals USB — Adaptateur Arduino Pro Micro
+Code et schéma manuel, description github par IA, relue manuellement.
 
 Adaptateur USB maison qui permet d'utiliser **séparément du volant** le shifter et les pédales Logitech (G25 / G27 / G29), avec en bonus une **button box** (8 boutons + 1 potentiomètre) sur la même carte.
 
