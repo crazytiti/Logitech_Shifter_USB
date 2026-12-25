@@ -90,6 +90,18 @@ Projet Cirkit Designer : <https://app.cirkitdesigner.com/project/43353de2-c23a-4
 - 1 potentiomètre (10 kΩ recommandé)
 - Fils, plaque à souder / prototypage
 
+## Boîtier imprimé en 3D
+
+![Aperçu 3D de la button box](button-box-3d.jpg)
+
+La button box est conçue pour être imprimée en 3D : façade avant inclinée (rouge sur l'aperçu) qui accueille les 8 boutons poussoirs et le potentiomètre, corps arrière (bleu) qui sert de boîtier pour l'électronique et l'Arduino, plus une patte de fixation et un support pour le connecteur DB9. Les trois fichiers STL fournis :
+
+| Fichier STL | Dimensions (mm) | Rôle |
+|---|---|---|
+| `box-av.stl` | 80 × 47 × 81 | Façade avant inclinée : 8 boutons + potentiomètre |
+| `BB2.stl` | 119 × 52 × 47 | Corps / boîtier arrière avec patte de fixation |
+| `db9-socket.stl` | 35 × 3 × 13,5 | Support / embase pour connecteur DB9 |
+
 ## Fichiers du dépôt
 
 | Fichier | Description |
@@ -100,7 +112,8 @@ Projet Cirkit Designer : <https://app.cirkitdesigner.com/project/43353de2-c23a-4
 | `Cirkit Designer IDE.url` | Raccourci vers le projet Cirkit Designer en ligne |
 | `arduino pro micro pinout.png` | Pinout de référence de l'Arduino Pro Micro |
 | `ArduinoJoystickLibrary-master.zip` | Bibliothèque Joystick requise (à installer dans l'IDE Arduino) |
-| `BB2.stl`, `box-av.stl`, `db9-socket.stl` | Pièces imprimées en 3D (boîtier / support DB9) |
+| `BB2.stl`, `box-av.stl`, `db9-socket.stl` | Pièces imprimées en 3D (boîtier / façade / support DB9) |
+| `button-box-3d.jpg` | Aperçu 3D du boîtier de la button box |
 
 ## Installation
 
