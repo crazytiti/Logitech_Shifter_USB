@@ -15,7 +15,7 @@ Le tout émule un seul joystick USB : 15 boutons et 4 axes.
 
 ## Schéma de câblage
 
-![Schéma de câblage](schema-cablage.jpg)
+![Schéma de câblage](schema-cablage.jpg_ko)
 
 Projet Cirkit Designer : <https://app.cirkitdesigner.com/project/43353de2-c23a-4920-a5e0-9941c18ebd84>
 (fichier `schema-cablage.ckt` inclus)
