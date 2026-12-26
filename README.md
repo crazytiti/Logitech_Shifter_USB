@@ -94,7 +94,8 @@ Projet Cirkit Designer : <https://app.cirkitdesigner.com/project/43353de2-c23a-4
 
 ![Aperçu 3D de la button box](button-box-3d.jpg)
 
-La button box est conçue pour être imprimée en 3D : façade avant inclinée (rouge sur l'aperçu) qui accueille les 8 boutons poussoirs et le potentiomètre, corps arrière (bleu) qui sert de boîtier pour l'électronique et l'Arduino, plus deux pattes de fixations pour le model de volant https://www.printables.com/model/1260380-directforce-wheel-direct-drive-steering-wheel-hove.
+La button box est conçue pour être imprimée en 3D : façade avant inclinée (rouge sur l'aperçu) qui accueille les 8 boutons poussoirs et le potentiomètre, corps arrière (bleu) qui sert de boîtier pour l'électronique et l'Arduino, plus deux pattes de fixations pour le modele de volant https://www.printables.com/model/1260380-directforce-wheel-direct-drive-steering-wheel-hove.
+Dispo également sur printable https://www.printables.com/model/1979872-ffb-wheel-pedals-shifter-button-box-for-logitech-g
 Les trois fichiers STL fournis :
 
 | Fichier STL | Dimensions (mm) | Rôle |
